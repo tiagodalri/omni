@@ -17,14 +17,18 @@
     <meta name="theme-color" content="#081525" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <!-- 09/12/2026: barra da hora sólida (default), não mais translúcida. Desde o iOS 26.1 o iPhone pinta um
+         degradê cinza por cima da hora em todo app instalado com black-translucent, e nada na página tira
+         (WebKit 301994). Com default a barra fica na cor do app (theme-color). O iPhone lê isto ao instalar:
+         quem já tinha o app precisa apagar o ícone e instalar de novo. -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="OMNI" />
     <meta name="format-detection" content="telephone=no" />
     <meta name="description" content="OMNI — plataforma de operações manuais e automatizadas." />
     <meta name="deriv-site-verification" content="0a461757aa7560bbbf63da14fcbab70740bee2a93acb173c20897b36f7d81e06" />
     <title>OMNI</title>
-    <script type="module" crossorigin src="/assets/omni-app.js?v=2512170b4049"></script>
-    <link rel="stylesheet" crossorigin href="/assets/omni.css?v=2512170b4049">
+    <script type="module" crossorigin src="/assets/omni-app.js?v=ce4120f8ec1d"></script>
+    <link rel="stylesheet" crossorigin href="/assets/omni.css?v=ce4120f8ec1d">
   </head>
   <body>
     
